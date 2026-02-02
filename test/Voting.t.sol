@@ -11,7 +11,8 @@ contract VotingTest is Test {
     function setUp() public {
         options.push("Option 1");
         options.push("Option 2");
-        voting = new Voting(options);
+        // Contract Options
+        voting = new Voting(options); 
     }
 
     function test_InitialProposals() public view {
