@@ -1,6 +1,6 @@
 # Quasar App (frontend)
 
-Web3 App for voting Citi Consulting
+Web3 App for voting City Consulting
 
 ## Install the dependencies
 ```bash

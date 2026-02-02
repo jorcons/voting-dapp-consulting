@@ -12,7 +12,7 @@
         />
 
         <q-toolbar-title>
-          Quasar App
+          Voting dApp - Citizen Consultation
         </q-toolbar-title>
 
         <div>Quasar v{{ $q.version }}</div>

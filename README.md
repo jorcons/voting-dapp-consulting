@@ -1,66 +1,28 @@
-## Foundry
+# 🗳️ Immutable Citizen Participation System
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+A decentralized application (dApp) designed for transparent and secure public consultations. This system allows users to vote on municipal proposals via the Ethereum Sepolia network, ensuring each vote is unique, auditable, and tamper-proof.
 
-Foundry consists of:
+## 🚀 Project Architecture
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+The project leverages a modern Web3 stack for robust performance and security:
 
-## Documentation
+* **Smart Contract:** Developed in Solidity 0.8.19 using the **Foundry** framework.
+* **Blockchain:** Deployed on the **Ethereum Sepolia Testnet**.
+* **Frontend:** Built with **Quasar Framework (Vue 3)** and **Ethers.js** for seamless blockchain interaction.
 
-https://book.getfoundry.sh/
+## 🔗 Blockchain Details
 
-## Usage
+* **Contract Address:** `0x...YOUR_ADDRESS_HERE...`
+* **Network:** Ethereum Sepolia (Testnet)
+* **Status:** ✅ Live and verifiable on [Etherscan](https://sepolia.etherscan.io/address/0x...YOUR_ADDRESS_HERE...)
 
-### Build
+## 🛠️ Setup and Installation
 
-```shell
-$ forge build
-```
+### Smart Contract (Back-end)
+We use Foundry for the contract lifecycle management:
+```bash
+# Compile contracts
+forge build
 
-### Test
-
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+# Run local tests
+forge test
