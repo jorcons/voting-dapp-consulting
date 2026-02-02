@@ -1,0 +1,28 @@
+# --- SEGURETAT (CRÍTIC) ---
+.env
+.env.local
+.env.*.local
+
+# --- FOUNDRY / SOLIDITY ---
+# Fitxers generats per la compilació i el desplegament
+out/
+cache/
+broadcast/
+lib/
+
+# --- FRONTEND (NODE / VUE / QUASAR) ---
+node_modules/
+.quasar/
+dist/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/frontend/dist
+/frontend/.quasar
+
+# --- IDE / SISTEMA ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
